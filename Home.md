@@ -5,5 +5,5 @@
 [draw.io class diagram template](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Class%20Diagram%20-%20Habit%20Tracker%20app#Uhttps%3A%2F%2Fdrive.google.com%2Fa%2Fseibert-media.net%2Fuc%3Fid%3D1pyTXpocApYeve1O4y0PqROruvMy_9SUO%26export%3Ddownload)
 
 Each entity is represented by a mxCell with a **unique id** and **parent**. We can infer what the cell is by looking at its **style**:
-* **Text**: further information needed.
+* **Text**: Could represent floating texts or properly classes. Further information needed.
 * **Arrow**: 
