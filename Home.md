@@ -25,8 +25,8 @@ Relevant information:
 * Style
 
 #### Arrow types (style):
-* diamonThin, endFill=0, dashed=0: Aggregation
-* diamonThin, endFill=1, dashed=0: Composition
+* diamonThin, endFill=0: Aggregation
+* diamonThin, endFill=1: Composition
 * block, dashed=0: Inheritance
 * block, dashed=1: Implementation
 * open/openThin, dashed=0: Association
