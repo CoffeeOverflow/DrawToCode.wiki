@@ -32,7 +32,7 @@ Relevant information:
 * open/openThin, dashed=0: Association
 * open/openThin, dashed=1: Dependency
 
-### Fields
+### Fields and Methods
 
 Access modifiers:
 * \+ Public
@@ -40,7 +40,8 @@ Access modifiers:
 * \# Protected
 * \~ Package 
 
-Fields do not have `()` before the `:`.
+Fields do not have `()` before the `:`. We can use that to distinguish between the two:
+Whenever there is a `()` after the name, that's a method.
 
 ### Class types:
 
