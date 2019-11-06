@@ -8,3 +8,14 @@ Each entity is represented by a mxCell with a **unique id** and a **parent**. We
 * **Text**: Could represent floating texts or proper classes. Further information required.
 * **Line**: Just a line flying around.
 * **Arrow**: Unfortunately it changes depending on the arrow properties. However, we can find *endArrow* or *startArrow* to check for its type.
+
+
+### Fields
+
+Access modifiers:
+* \+ Public
+* \- Private
+* \# Protected
+* \~ Package 
+
+Fields do not have `()` before the `:`.
