@@ -24,7 +24,7 @@ Important information:
 * End/startArrow
 * Style
 
-#### Arrow types:
+#### Arrow types (style):
 * diamonThin, endFill=0, dashed=0: Aggregation
 * diamonThin, endFill=1, dashed=0: Composition
 * block, dashed=0: Inheritance
@@ -42,6 +42,6 @@ Access modifiers:
 
 Fields do not have `()` before the `:`.
 
-### Types of class:
+### Class types:
 
 * **Class 5**: Just a bunch of HTML tags embedded inside an XML file, with a tag `<hr line=1>` that separates the class name, attributes and methods.
