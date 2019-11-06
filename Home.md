@@ -7,4 +7,4 @@
 Each entity is represented by a mxCell with a **unique id** and **parent**. We can infer what the cell is by looking at its **style**:
 * **Text**: Could represent floating texts or proper classes. Further information required.
 * **Line**: Just a line flying around.
-* **Arrow**: Unfortunately it changes depending on the arrow properties. However we can use *endArrow* or *startArrow* to check that.
+* **Arrow**: Unfortunately it changes depending on the arrow properties. However, we can use *endArrow* or *startArrow* to check for its type.
