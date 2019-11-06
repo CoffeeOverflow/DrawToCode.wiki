@@ -24,3 +24,7 @@ Access modifiers:
 * \~ Package 
 
 Fields do not have `()` before the `:`.
+
+### Types of class:
+
+* **Class 5**: Just a bunch of HTML tags embedded inside an XML file, with a tag `<hr line=1>` that separates the class name, attributes and methods.
