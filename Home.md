@@ -1,4 +1,4 @@
-# Welcome to the drawtocode wiki!
+# Welcome to the DrawToCode wiki!
 
 ## Teams:
 * XML to intermediary language: @Aianshay, @Arouck
