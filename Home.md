@@ -1,5 +1,9 @@
 # Welcome to the drawtocode wiki!
 
+## Teams:
+* XML to intermediary language: @Aianshay, @Arouck
+* Intermediary language to Code: @Renan-Cunha, @VitorCantao
+
 ## UML
 [Wikipedia - Class Diagram](https://en.wikipedia.org/wiki/Class_diagram)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Uml_classes_en.svg/300px-Uml_classes_en.svg.png)
