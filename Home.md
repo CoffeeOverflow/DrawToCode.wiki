@@ -25,9 +25,11 @@ Important information:
 * Style
 
 #### Arrow types:
-* diamonThin, endFill=0: Aggregation
-* diamonThin, endFill=1: Composition
-* open/openThin: Association
+* diamonThin, endFill=0, dashed=0: Aggregation
+* diamonThin, endFill=1, dashed=0: Composition
+* diamonThin, dashed=1: Implementation
+* open/openThin, dashed=0: Association
+* open/openThin, dashed=1: Dependency
 
 ### Fields
 
