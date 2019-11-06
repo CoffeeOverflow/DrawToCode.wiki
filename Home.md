@@ -18,7 +18,7 @@ Each entity is represented by a mxCell with a **unique id** and a **parent**. We
 * **Arrow**: Unfortunately it changes depending on the arrow properties. However, we can find *endArrow* or *startArrow* to check for its type.
 
 ## Arrows
-Important information:
+Relevant information:
 * Target
 * Source
 * End/startArrow
