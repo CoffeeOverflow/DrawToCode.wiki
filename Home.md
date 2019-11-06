@@ -22,6 +22,7 @@ Important information:
 * Target
 * Source
 * End/startArrow
+* Style
 
 #### Arrow types:
 * diamonThin, endFill=0: Aggregation
