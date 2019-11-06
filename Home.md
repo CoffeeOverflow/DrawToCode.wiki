@@ -16,8 +16,17 @@ Each entity is represented by a mxCell with a **unique id** and a **parent**. We
 * **Text**: Could represent floating texts or proper classes. Further information required.
 * **Line**: Just a line flying around.
 * **Arrow**: Unfortunately it changes depending on the arrow properties. However, we can find *endArrow* or *startArrow* to check for its type.
-* **Class 5**: Just a bunch of HTML tags embedded inside an XML file, with a tag <\hr line=1> that separates the class name, attributes and methods.
 
+## Arrows
+Important information:
+* Target
+* Source
+* End/startArrow
+
+#### Arrow types:
+* diamonThin, endFill=0: Aggregation
+* diamonThin, endFill=1: Composition
+* open/openThin: Association
 
 ### Fields
 
