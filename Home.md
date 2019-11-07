@@ -43,6 +43,6 @@ Access modifiers:
 Fields do not have `()` before the `:`. We can use that to distinguish between the two:
 Whenever there is a `()` after the name, that's a method.
 
-### Class types:
+### Types of classes:
 
 * **Class 5**: Just a bunch of HTML tags embedded inside an XML file, with a tag `<hr line=1>` that separates the class name, attributes and methods.
