@@ -33,4 +33,12 @@ def select_language(language: str) -> LanguageInterface:
     return language_writer
 ```
 
-### 
+### DrawIo Rules
+
+To use our solution there are some rules:
+
+1. It only accept Class5 class box and Interface2 interface box;
+2. Classes and Interfaces names should be in bold;
+3. **Attributes must have a name and a type sepparated by :**
+4. To use inheritances and implementations, you must use these arrows: ![](https://raw.githubusercontent.com/CoffeeOverflow/DrawToCode/master/docs/arrows.png)
+5. To use interfaces you have to erase attributes fiels, using backspace until it erases the hr line like the image bellow: ![](https://i.imgur.com/yGzrT5V.png)
